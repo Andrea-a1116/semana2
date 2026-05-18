@@ -1,0 +1,11 @@
+pwd
+cd /c
+ls
+mkdir semana2
+cd semana2
+touch preguntas-semana2.txt
+ls
+touch comandos-terminal.txt
+ls
+touch reflexion-semana2.txt
+ls
